@@ -6,7 +6,7 @@
 5. Протокол TCP. Гарантия доставки. Flow Control и Congestion Control.
 6. Отказоустойчивость на сетевом уровне.
 7. Протокол HTTP. HTTPS. HTTP/2.
-8. Угрозы в сети. DDoS, XSS, CSRF, Man-In-The-Middle. Что такое CORS?
+8. Угрозы в сети. DDoS, XSS, CSRF, Man-In-The-Middle. Что такое CORS? +
 9. OAuth2, OpenID Connect, JWT, JWKs. +
 10. Масштабирование и балансировка back-end’ов. +
 11. Кэширование. +
